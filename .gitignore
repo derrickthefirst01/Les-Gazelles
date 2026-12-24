@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+backend/.env
+*.local
+uploads/photos/*
+backend/uploads/photos/*
+backend/private/applications/*
+!backend/uploads/photos/.gitkeep
+!backend/private/applications/.gitkeep
+.DS_Store
+.vite/
+*.log
+qoder*
+.qwen*
+vibe_images/

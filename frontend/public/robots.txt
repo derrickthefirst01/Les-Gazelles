@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /admin/photos/
+
+# Replace the domain below with the live website domain after deployment.
+Sitemap: https://www.lesgazelles.rw/sitemap.xml

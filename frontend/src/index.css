@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply overflow-x-hidden bg-cream font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button,
+  [role='button'] {
+    cursor: pointer;
+  }
+
+  img,
+  picture,
+  svg {
+    shape-rendering: geometricPrecision;
+  }
+
+  ::selection {
+    background: #f4a62a;
+    color: #164e8a;
+  }
+
+  :focus-visible {
+    outline: 2px solid #f4a62a;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-wide {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.24em];
+  }
+
+  .eyebrow-line::before {
+    content: '';
+    @apply block h-px w-8 bg-current opacity-60;
+  }
+
+  .prose-school p {
+    @apply text-[15px] leading-7 text-ink/70 sm:text-base sm:leading-8;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-navy/15 bg-white px-4 py-3 text-[15px] text-ink shadow-sm outline-none transition placeholder:text-ink/35 focus:border-royal focus:ring-4 focus:ring-royal/10;
+  }
+
+  .field-label {
+    @apply mb-2 block text-[11px] font-bold uppercase tracking-[0.16em] text-navy/60;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .mask-fade-r {
+    mask-image: linear-gradient(to right, black 85%, transparent 100%);
+  }
+}
