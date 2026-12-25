@@ -1,0 +1,1 @@
+const router=require('express').Router();const asyncHandler=require('../utils/asyncHandler');const {requireAdmin}=require('../middleware/auth');const c=require('../controllers/developerController');router.get('/',asyncHandler(c.public));router.get('/admin',requireAdmin,asyncHandler(c.admin));router.put('/admin',requireAdmin,asyncHandler(c.update));module.exports=router;
