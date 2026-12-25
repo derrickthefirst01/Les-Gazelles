@@ -1,6 +1,8 @@
 import { ArrowUpRight, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import Logo from '../ui/Logo';
 import { SCHOOL } from '../../lib/site';
+import { useEffect, useState } from 'react';
+import { developerApi } from '../../lib/api';
 
 const QUICK_LINKS = [
   { label: 'Home', href: '/' },
@@ -70,7 +72,7 @@ export default function Footer() {
               Explore
             </h3>
             <ul className="mt-5 space-y-3">
-              {QUICK_LINKS.map((link) => (
+              {[...QUICK_LINKS, ...(developersVisible ? [{ label: 'Meet Our Developers', href: '/developers/' }] : [])].map((link) => (
                 <li key={link.label}>
                   <a
                     href={link.href}
