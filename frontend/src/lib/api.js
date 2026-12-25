@@ -137,6 +137,12 @@ export const applicationApi = {
   },
 };
 
+export const developerApi = {
+  public() { return request('/api/developers'); },
+  admin(token) { return request('/api/developers/admin', { token }); },
+  update(payload, token) { return request('/api/developers/admin', { method: 'PUT', body: payload, token }); },
+};
+
 export const authApi = {
   login(email, password) {
     return request('/api/auth/login', { method: 'POST', body: { email, password } });
