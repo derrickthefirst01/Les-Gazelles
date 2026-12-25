@@ -1,11 +1,11 @@
-import { ExternalLink, Image, Inbox, LogOut, ShieldCheck, Users } from 'lucide-react';
+import { ExternalLink, Image, Inbox, LogOut, ShieldCheck, Users, Code2 } from 'lucide-react';
 import Logo from '../ui/Logo';
 import { getAdminEmail } from '../../lib/auth';
 
 const NAV_ITEMS = [
   { key: 'applications', label: 'Applications', href: '/admin/applications/', icon: Users },
   { key: 'enquiries', label: 'Enquiries', href: '/admin/enquiries/', icon: Inbox },
-  { key: 'photos', label: 'Photo library', href: '/admin/photos/', icon: Image },
+  { key: 'photos', label: 'Photo library', href: '/admin/photos/', icon: Image },\n  { key: 'developers', label: 'Meet Our Developers', href: '/admin/developers/', icon: Code2 },
 ];
 
 export default function AdminShell({ active, live = true, onLogout, children }) {
@@ -109,7 +109,7 @@ export default function AdminShell({ active, live = true, onLogout, children }) 
 
         {children}
 
-        <nav className="fixed bottom-3 left-3 right-3 z-50 grid h-16 grid-cols-3 rounded-xl border border-navy/10 bg-white/95 px-2 shadow-lift backdrop-blur-xl lg:hidden" aria-label="Mobile admin navigation">
+        <nav className="fixed bottom-3 left-3 right-3 z-50 grid h-16 grid-cols-4 rounded-xl border border-navy/10 bg-white/95 px-2 shadow-lift backdrop-blur-xl lg:hidden" aria-label="Mobile admin navigation">
           {NAV_ITEMS.map((item) => {
             const Icon = item.icon;
             const isActive = active === item.key;
