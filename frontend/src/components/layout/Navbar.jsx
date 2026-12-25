@@ -4,6 +4,7 @@ import { ArrowUpRight, ChevronDown, Menu, Phone, X } from 'lucide-react';
 import Logo from '../ui/Logo';
 import Button from '../ui/Button';
 import { NAV_LINKS, SCHOOL } from '../../lib/site';
+import { developerApi } from '../../lib/api';
 
 function normalisePath(pathname) {
   return pathname.replace(/\/+$/, '') || '/';
@@ -12,6 +13,9 @@ function normalisePath(pathname) {
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [developersVisible, setDevelopersVisible] = useState(false);
+
+  useEffect(() => { developerApi.public().then((data) => setDevelopersVisible(Boolean(data?.visible))).catch(() => setDevelopersVisible(false)); }, []);
   const pathname = normalisePath(window.location.pathname);
 
   useEffect(() => {
@@ -43,7 +47,7 @@ export default function Navbar() {
         <Logo />
 
         <nav className="hidden items-center gap-4 xl:flex" aria-label="Main navigation">
-          {NAV_LINKS.map((link) => {
+          {[...NAV_LINKS, ...(developersVisible ? [{ label: 'Meet Our Developers', href: '/developers/' }] : [])].map((link) => {
             const active = isActive(link);
             return (
               <div key={link.label} className="group relative">
