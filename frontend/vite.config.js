@@ -18,11 +18,11 @@ const PAGE_ENTRIES = {
   '/school-life': '/school-life/index.html',
   '/news': '/news/index.html',
   '/gallery': '/gallery/index.html',
-  '/contact': '/contact/index.html',
+  '/contact': '/contact/index.html',\n  '/developers': '/developers/index.html',
   '/admin': '/admin/index.html',
   '/admin/photos': '/admin/photos/index.html',
   '/admin/enquiries': '/admin/enquiries/index.html',
-  '/admin/applications': '/admin/applications/index.html',
+  '/admin/applications': '/admin/applications/index.html',\n  '/admin/developers': '/admin/developers/index.html',
 };
 
 function cleanUrlsPlugin() {
@@ -69,11 +69,11 @@ export default defineConfig({
         schoolLife: page('school-life/index.html'),
         news: page('news/index.html'),
         gallery: page('gallery/index.html'),
-        contact: page('contact/index.html'),
+        contact: page('contact/index.html'),\n        developers: page('developers/index.html'),
         admin: page('admin/index.html'),
         adminPhotos: page('admin/photos/index.html'),
         adminEnquiries: page('admin/enquiries/index.html'),
-        adminApplications: page('admin/applications/index.html'),
+        adminApplications: page('admin/applications/index.html'),\n        adminDevelopers: page('admin/developers/index.html'),
         notFound: page('404.html'),
       },
     },
