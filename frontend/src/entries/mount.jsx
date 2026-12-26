@@ -12,6 +12,20 @@ if (typeof window !== 'undefined' && 'serviceWorker' in navigator && import.meta
   });
 }
 
+
+function applySavedPreferences() {
+  const theme = localStorage.getItem('lg_theme') || 'light';
+  const language = localStorage.getItem('lg_language') || 'en';
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.lang = language;
+}
+
+if (typeof window !== 'undefined') {
+  applySavedPreferences();
+  window.addEventListener('lg-preferences-changed', applySavedPreferences);
+  window.addEventListener('storage', applySavedPreferences);
+}
+
 export function mount(node) {
   ReactDOM.createRoot(document.getElementById('root')).render(
     <React.StrictMode>
