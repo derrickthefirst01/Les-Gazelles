@@ -1,13 +1,13 @@
 import { useEffect,useState } from 'react';
-import { RefreshCw, Plus, Trash2, Eye, EyeOff, RotateCcw } from 'lucide-react';
+import { RefreshCw, Plus, Trash2, RotateCcw } from 'lucide-react';
 import toast from 'react-hot-toast';
 import AdminShell from '../components/admin/AdminShell';
 import { developerApi } from '../lib/api';
 import { getToken,clearSession } from '../lib/auth';
 const seed=[
-{name:'Derrick',role:'Founder & Full-Stack Developer',focus:'Software Development',bio:'Passionate about building complete digital solutions, from frontend experiences to reliable backend systems.',skills:['Frontend development','Backend development','Database design','API development'],contact:'+250 723 142 765|derrickkwizera771@gmail.com',photoUrl:''},
-{name:'Ndatimana Dodoce',role:'Full-Stack Developer',focus:'Visual Communication & Branding',bio:'Focused on visual communication, creative concepts, attractive designs and professional digital branding.',skills:['Visual communication','Creative concepts','Branding','Digital design'],contact:'+250 739 121 880|dodocendatimana@gmail.com',photoUrl:''},
-{name:'Gentille',role:'Full-Stack Developer',focus:'Creative Design & Branding',bio:'Focused on creative design, visual presentation, branding and attractive digital experiences.',skills:['Creative design','Visual presentation','Branding','Digital experiences'],contact:'+250 721 805 904|jeangentilleishimwe@gmail.com',photoUrl:''}
+{name:'Derrick',role:'Founder & Full-Stack Developer',focus:'Software Development',bio:'Passionate about building complete digital solutions, from frontend experiences to reliable backend systems.',skills:['Frontend development','Backend development','Database design','API development'],contact:'',photoUrl:''},
+{name:'Ndatimana Dodoce',role:'Full-Stack Developer',focus:'Visual Communication & Branding',bio:'Focused on visual communication, creative concepts, attractive designs and professional digital branding.',skills:['Visual communication','Creative concepts','Branding','Digital design'],contact:'',photoUrl:''},
+{name:'Gentille',role:'Full-Stack Developer',focus:'Creative Design & Branding',bio:'Focused on creative design, visual presentation, branding and attractive digital experiences.',skills:['Creative design','Visual presentation','Branding','Digital experiences'],contact:'',photoUrl:''}
 ];
 const blank={name:'',role:'',focus:'',bio:'',skills:[],contact:'',photoUrl:''};
 export default function AdminDevelopersPage(){
