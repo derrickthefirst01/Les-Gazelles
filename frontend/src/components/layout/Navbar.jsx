@@ -130,7 +130,7 @@ export default function Navbar() {
           >
             <div className="container-wide py-6">
               <nav className="flex flex-col" aria-label="Mobile navigation">
-                {[...NAV_LINKS, ...(developersVisible ? [{ label: 'Meet Our Developers', href: '/developers/' }] : [])].map((link) => (
+                {NAV_LINKS.map((link) => (
                   <div key={link.label} className="border-b border-navy/8 py-4">
                     <a
                       href={link.href}
