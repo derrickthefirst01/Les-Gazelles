@@ -98,3 +98,14 @@
     mask-image: linear-gradient(to right, black 85%, transparent 100%);
   }
 }
+
+
+/* User-selectable dark appearance */
+html[data-theme='dark'] body { background: #101a29; color: #e7edf5; }
+html[data-theme='dark'] .bg-cream { background-color: #172437 !important; }
+html[data-theme='dark'] .bg-white { background-color: #1e2d42 !important; }
+html[data-theme='dark'] .bg-mist { background-color: #142033 !important; }
+html[data-theme='dark'] .text-navy { color: #e5edf8 !important; }
+html[data-theme='dark'] .text-ink { color: #d6e0ec !important; }
+html[data-theme='dark'] .border-navy\/10, html[data-theme='dark'] .border-navy\/8, html[data-theme='dark'] .border-navy\/15 { border-color: rgba(220,235,255,.16) !important; }
+html[data-theme='dark'] .field { background-color: #1e2d42; color: #e7edf5; border-color: rgba(220,235,255,.2); }
