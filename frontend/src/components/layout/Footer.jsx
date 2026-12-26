@@ -22,6 +22,13 @@ const EDUCATION_LINKS = [
 ];
 
 export default function Footer() {
+  const [developersVisible, setDevelopersVisible] = useState(false);
+  useEffect(() => {
+    developerApi.public()
+      .then((data) => setDevelopersVisible(Boolean(data?.visible)))
+      .catch(() => setDevelopersVisible(false));
+  }, []);
+
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-deep text-white/65">
       <div className="container-wide relative py-16 lg:py-20">
