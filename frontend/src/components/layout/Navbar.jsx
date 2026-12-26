@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowUpRight, ChevronDown, Menu, Phone, X } from 'lucide-react';
 import Logo from '../ui/Logo';
 import Button from '../ui/Button';
+import LanguageThemeControls from './LanguageThemeControls';
 import { NAV_LINKS, SCHOOL } from '../../lib/site';
 
 function normalisePath(pathname) {
@@ -92,7 +93,7 @@ export default function Navbar() {
           })}
         </nav>
 
-        <div className="hidden items-center gap-3 xl:flex">
+        <div className="hidden items-center gap-3 xl:flex">\n          <LanguageThemeControls />
           <a
             href={SCHOOL.phoneHref}
             className="hidden h-11 w-11 items-center justify-center rounded-full border border-navy/15 text-navy transition hover:border-royal/40 hover:bg-royal/5 2xl:inline-flex"
@@ -160,7 +161,7 @@ export default function Navbar() {
                   </div>
                 ))}
               </nav>
-              <div className="mt-6 flex flex-col gap-3">
+              <div className="mt-6 flex flex-col gap-3">\n                <LanguageThemeControls compact />
                 <Button to="/apply/" className="w-full">
                   Apply Now
                 </Button>
