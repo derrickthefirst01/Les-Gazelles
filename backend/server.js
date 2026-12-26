@@ -17,6 +17,7 @@ const authRoutes = require('./routes/authRoutes');
 const enquiryRoutes = require('./routes/enquiryRoutes');
 const applicationRoutes = require('./routes/applicationRoutes');
 const developerRoutes = require('./routes/developerRoutes');
+const adminSettingsRoutes = require('./routes/adminSettingsRoutes');
 
 async function start() {
   const app = express();
@@ -59,6 +60,7 @@ async function start() {
   app.use('/api/enquiries', enquiryRoutes);
   app.use('/api/applications', applicationRoutes);
   app.use('/api/developers', developerRoutes);
+  app.use('/api/admin-settings', adminSettingsRoutes);
 
   app.use('/api', notFound);
 
