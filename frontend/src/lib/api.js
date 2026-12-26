@@ -137,6 +137,10 @@ export const applicationApi = {
   },
 };
 
+export const adminSettingsApi = {
+  updateCredentials(payload, token) { return request('/api/admin-settings/credentials', { method: 'PUT', body: payload, token }); },
+};
+
 export const developerApi = {
   public() { return request('/api/developers'); },
   admin(token) { return request('/api/developers/admin', { token }); },
