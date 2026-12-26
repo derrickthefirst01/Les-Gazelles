@@ -79,7 +79,7 @@ export default function Footer() {
               Explore
             </h3>
             <ul className="mt-5 space-y-3">
-              {[...QUICK_LINKS, ...(developersVisible ? [{ label: 'Meet Our Developers', href: '/developers/' }] : [])].map((link) => (
+              {QUICK_LINKS.map((link) => (
                 <li key={link.label}>
                   <a
                     href={link.href}
@@ -147,6 +147,7 @@ export default function Footer() {
             © {new Date().getFullYear()} {SCHOOL.name}. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            {developersVisible ? <a href="/developers/" className="transition-colors hover:text-gold">Meet Our Developers</a> : null}
             <span>Demonstration photographs are clearly labelled.</span>
             <a href="/admin/" className="transition-colors hover:text-gold">
               Content studio
