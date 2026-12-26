@@ -25,6 +25,7 @@ const PAGE_ENTRIES = {
   '/admin/enquiries': '/admin/enquiries/index.html',
   '/admin/applications': '/admin/applications/index.html',
   '/admin/developers': '/admin/developers/index.html',
+  '/admin/settings': '/admin/settings/index.html',
 };
 
 function cleanUrlsPlugin() {
@@ -78,6 +79,7 @@ export default defineConfig({
         adminEnquiries: page('admin/enquiries/index.html'),
         adminApplications: page('admin/applications/index.html'),
         adminDevelopers: page('admin/developers/index.html'),
+        adminSettings: page('admin/settings/index.html'),
         notFound: page('404.html'),
       },
     },
