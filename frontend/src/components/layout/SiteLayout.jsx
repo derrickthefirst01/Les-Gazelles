@@ -1,4 +1,3 @@
-import TopBar from './TopBar';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import FloatingWhatsApp from './FloatingWhatsApp';
@@ -16,7 +15,6 @@ export default function SiteLayout({ children }) {
         Skip to content
       </a>
       <div className="flex min-h-screen flex-col">
-        <TopBar />
         <Navbar />
         <main id="main-content" className="flex-1">
           {children}
