@@ -1,0 +1,1 @@
+import {mount} from './mount';import ProtectedRoute from '../components/admin/ProtectedRoute';import AdminSettingsPage from '../pages/AdminSettingsPage';mount(<ProtectedRoute><AdminSettingsPage/></ProtectedRoute>);
