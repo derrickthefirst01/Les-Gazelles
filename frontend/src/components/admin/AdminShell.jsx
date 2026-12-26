@@ -5,7 +5,8 @@ import { getAdminEmail } from '../../lib/auth';
 const NAV_ITEMS = [
   { key: 'applications', label: 'Applications', href: '/admin/applications/', icon: Users },
   { key: 'enquiries', label: 'Enquiries', href: '/admin/enquiries/', icon: Inbox },
-  { key: 'photos', label: 'Photo library', href: '/admin/photos/', icon: Image },\n  { key: 'developers', label: 'Meet Our Developers', href: '/admin/developers/', icon: Code2 },
+  { key: 'photos', label: 'Photo library', href: '/admin/photos/', icon: Image },
+  { key: 'developers', label: 'Meet Our Developers', href: '/admin/developers/', icon: Code2 },
 ];
 
 export default function AdminShell({ active, live = true, onLogout, children }) {
