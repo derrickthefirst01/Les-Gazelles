@@ -149,6 +149,7 @@ export default function Footer() {
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
             {developersVisible ? <a href="/developers/" className="transition-colors hover:text-gold">Meet Our Developers</a> : null}
+            <LanguageThemeControls compact />
             <span>Demonstration photographs are clearly labelled.</span>
             <a href="/admin/" className="transition-colors hover:text-gold">
               Content studio
