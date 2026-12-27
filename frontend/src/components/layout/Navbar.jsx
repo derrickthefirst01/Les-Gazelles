@@ -3,7 +3,8 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowUpRight, ChevronDown, Menu, Phone, X } from 'lucide-react';
 import Logo from '../ui/Logo';
 import Button from '../ui/Button';
-import LanguageThemeControls from './LanguageThemeControls';
+import LanguageThemeControls, { translatedLabel } from './LanguageThemeControls';
+import { useLanguage } from '../../hooks/useLanguage';
 import { NAV_LINKS, SCHOOL } from '../../lib/site';
 
 function normalisePath(pathname) {
@@ -11,6 +12,7 @@ function normalisePath(pathname) {
 }
 
 export default function Navbar() {
+  const language = useLanguage();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const pathname = normalisePath(window.location.pathname);
@@ -47,7 +49,7 @@ export default function Navbar() {
           {NAV_LINKS.map((link) => {
             const active = isActive(link);
             return (
-              <div key={link.label} className="group relative">
+              <div key={translatedLabel(link.label, language)} className="group relative">
                 <a
                   href={link.href}
                   className={`relative inline-flex items-center gap-1 py-2 text-[10px] font-bold uppercase tracking-[0.15em] transition-colors ${
@@ -103,7 +105,7 @@ export default function Navbar() {
             <Phone size={16} strokeWidth={2} aria-hidden="true" />
           </a>
           <Button to="/apply/" size="sm" className="h-11 px-6">
-            Apply Now
+            {translatedLabel('Apply Now', language)}
             <ArrowUpRight size={14} strokeWidth={2.4} aria-hidden="true" />
           </Button>
         </div>
