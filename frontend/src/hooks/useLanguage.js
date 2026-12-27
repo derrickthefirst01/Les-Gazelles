@@ -1,0 +1,2 @@
+import {useEffect,useState} from 'react';
+export function useLanguage(){const [language,setLanguage]=useState('en');useEffect(()=>{const sync=()=>setLanguage(localStorage.getItem('lg_language')||'en');sync();window.addEventListener('lg-preferences-changed',sync);window.addEventListener('storage',sync);return()=>{window.removeEventListener('lg-preferences-changed',sync);window.removeEventListener('storage',sync);};},[]);return language;}
