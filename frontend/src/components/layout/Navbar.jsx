@@ -57,7 +57,7 @@ export default function Navbar() {
                   }`}
                   aria-current={active ? 'page' : undefined}
                 >
-                  {link.label}
+                  {translatedLabel(link.label, language)}
                   {link.children ? (
                     <ChevronDown
                       size={11}
@@ -79,7 +79,7 @@ export default function Navbar() {
                     <div className="overflow-hidden rounded-2xl border border-navy/10 bg-white p-2 shadow-lift">
                       {link.children.map((child) => (
                         <a
-                          key={child.label}
+                          key={translatedLabel(child.label, language)}
                           href={child.href}
                           className="flex items-center justify-between rounded-xl px-3.5 py-3 text-[10px] font-bold uppercase tracking-[0.12em] text-navy/70 transition hover:bg-cream hover:text-navy"
                         >
@@ -96,6 +96,7 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-3 xl:flex">
+          <a href="/admin/" className="rounded-full border border-royal/30 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-royal transition hover:bg-royal hover:text-white">Sign in</a>
           <LanguageThemeControls />
           <a
             href={SCHOOL.phoneHref}
@@ -165,6 +166,7 @@ export default function Navbar() {
                 ))}
               </nav>
               <div className="mt-6 flex flex-col gap-3">
+                <a href="/admin/" onClick={() => setOpen(false)} className="rounded-full border border-royal/30 px-4 py-3 text-center text-xs font-bold uppercase tracking-widest text-royal">School sign in</a>
                 <LanguageThemeControls compact />
                 <Button to="/apply/" className="w-full">
                   Apply Now
