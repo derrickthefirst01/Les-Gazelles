@@ -3,6 +3,7 @@ import Logo from '../ui/Logo';
 import { SCHOOL } from '../../lib/site';
 import { useEffect, useState } from 'react';
 import { developerApi } from '../../lib/api';
+import LanguageThemeControls from './LanguageThemeControls';
 
 const QUICK_LINKS = [
   { label: 'Home', href: '/' },
