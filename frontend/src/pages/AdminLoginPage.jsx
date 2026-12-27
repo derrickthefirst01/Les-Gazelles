@@ -56,7 +56,7 @@ export default function AdminLoginPage() {
         <div className="relative">
           <Logo variant="light" />
           <p className="mt-16 text-[10px] font-bold uppercase tracking-[0.22em] text-gold-soft">
-            Content studio
+            School staff sign-in
           </p>
           <h1 className="mt-4 max-w-md font-display text-4xl leading-[1.12]">
             The school&apos;s photographs, published in minutes.
@@ -107,7 +107,7 @@ export default function AdminLoginPage() {
               <LockKeyhole size={12} aria-hidden="true" />
               Administrator access
             </span>
-            <h2 className="mt-5 font-display text-3xl text-navy sm:text-4xl">Sign in to your studio</h2>
+            <h2 className="mt-5 font-display text-3xl text-navy sm:text-4xl">School staff sign-in</h2>
             <p className="mt-3 text-sm leading-6 text-ink/55">
               Use the administrator email and password provided to the school.
             </p>
