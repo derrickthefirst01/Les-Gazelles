@@ -25,6 +25,32 @@ const FACTS = [
 ];
 
 export default function WelcomeSection() {
+  const language = useLanguage();
+  const translations = {
+    en: {
+      eyebrow: 'A welcome from the school',
+      title: 'Every child is known, encouraged and given room to grow.',
+      intro: 'Welcome to Les Gazelles Nursery and Primary School. We are a private day school serving families in Musamvu, Karenge and the wider Kibungo community. Our work is guided by a simple belief: a good school helps children feel safe, seen and capable.',
+      second: 'From the first days of pre-primary to the growing independence of primary school, we give children patient guidance, purposeful learning and the confidence to keep trying. We look forward to welcoming your family.',
+      management: 'The school management', about: 'About our school', mission: 'Our mission & vision',
+    },
+    rw: {
+      eyebrow: 'Ubutumwa bw’ikaze bw’ishuri',
+      title: 'Buri mwana aramenyekana, agaterwa inkunga kandi agahabwa amahirwe yo gukura.',
+      intro: 'Murakaza neza mu Ishuri ry’incuke n’abanza rya Les Gazelles. Ni ishuri ryigenga ryakira imiryango yo muri Musamvu, Karenge no mu gace ka Kibungo. Twemera ko ishuri ryiza rifasha abana kumva batekanye, bitabwaho kandi bashoboye.',
+      second: 'Kuva mu mashuri y’incuke kugeza mu mashuri abanza, duha abana ubuyobozi bwihangana, amasomo afite intego n’icyizere cyo gukomeza kugerageza. Twishimiye kwakira umuryango wawe.',
+      management: 'Ubuyobozi bw’ishuri', about: 'Ibyerekeye ishuri', mission: 'Intego n’icyerekezo',
+    },
+    fr: {
+      eyebrow: 'Bienvenue de la part de l’école',
+      title: 'Chaque enfant est connu, encouragé et accompagné pour grandir.',
+      intro: 'Bienvenue à l’école maternelle et primaire Les Gazelles. Nous sommes une école privée qui accueille les familles de Musamvu, Karenge et de la communauté de Kibungo. Nous croyons qu’une bonne école aide chaque enfant à se sentir en sécurité, reconnu et capable.',
+      second: 'De la maternelle aux premières années du primaire, nous accompagnons les enfants avec patience, des apprentissages utiles et la confiance nécessaire pour persévérer. Nous serons heureux d’accueillir votre famille.',
+      management: 'La direction de l’école', about: 'À propos de notre école', mission: 'Notre mission et notre vision',
+    },
+  };
+  const copy = translations[language] || translations.en;
+  const t = (key, fallback) => copy[key] || fallback;
   return (
     <section className="relative overflow-hidden bg-white py-20 lg:py-28">
       <div
@@ -43,16 +69,8 @@ export default function WelcomeSection() {
               <span className="absolute -top-4 left-6 grid h-9 w-9 place-items-center rounded-full bg-gold text-deep shadow-soft">
                 <Quote size={16} strokeWidth={2.2} aria-hidden="true" />
               </span>
-              <p className="text-[15px] leading-8 text-ink/70">
-                Welcome to Les Gazelles Nursery and Primary School. We are a private day school
-                serving families in Musamvu, Karenge and the wider Kibungo community. Our work is
-                guided by a simple belief: a good school helps children feel safe, seen and capable.
-              </p>
-              <p className="mt-4 text-[15px] leading-8 text-ink/70">
-                From the first days of pre-primary to the growing independence of primary school, we
-                give children patient guidance, purposeful learning and the confidence to keep
-                trying. We look forward to welcoming your family.
-              </p>
+              <p className="text-[15px] leading-8 text-ink/70">{t('intro', 'Welcome to Les Gazelles Nursery and Primary School. We are a private day school serving families in Musamvu, Karenge and the wider Kibungo community. Our work is guided by a simple belief: a good school helps children feel safe, seen and capable.')}</p>
+              <p className="mt-4 text-[15px] leading-8 text-ink/70">{t('second', 'From the first days of pre-primary to the growing independence of primary school, we give children patient guidance, purposeful learning and the confidence to keep trying. We look forward to welcoming your family.')}</p>
               <p className="mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-navy/55">
                 {t('management', 'The school management')}
                 <span className="mt-1 block font-medium normal-case tracking-normal text-ink/40">
