@@ -1,6 +1,7 @@
 import { ArrowRight, BadgeCheck, HeartHandshake, MapPin, Quote } from 'lucide-react';
 import Button from '../components/ui/Button';
 import Reveal from '../components/ui/Reveal';
+import { useLanguage } from '../hooks/useLanguage';
 
 const FACTS = [
   {
@@ -33,9 +34,9 @@ export default function WelcomeSection() {
       <div className="container-wide relative">
         <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
           <Reveal>
-            <p className="eyebrow eyebrow-line text-royal">A welcome from the school</p>
+            <p className="eyebrow eyebrow-line text-royal">{t('eyebrow', 'A welcome from the school')}</p>
             <h2 className="mt-5 max-w-2xl font-display text-3xl leading-[1.12] text-balance text-navy sm:text-4xl lg:text-[3rem]">
-              Every child is known, encouraged and given room to grow.
+              {t('title', 'Every child is known, encouraged and given room to grow.')}
             </h2>
 
             <div className="relative mt-7 max-w-2xl rounded-[28px] border border-navy/8 bg-mist p-6 sm:p-8">
@@ -53,7 +54,7 @@ export default function WelcomeSection() {
                 trying. We look forward to welcoming your family.
               </p>
               <p className="mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-navy/55">
-                The school management
+                {t('management', 'The school management')}
                 <span className="mt-1 block font-medium normal-case tracking-normal text-ink/40">
                   Les Gazelles Nursery and Primary School
                 </span>
@@ -62,11 +63,11 @@ export default function WelcomeSection() {
 
             <div className="mt-7 flex flex-wrap items-center gap-4">
               <Button to="/about/" variant="navy">
-                About our school
+                {t('about', 'About our school')}
                 <ArrowRight size={14} aria-hidden="true" />
               </Button>
               <Button to="/mission-vision/" variant="ghost">
-                Our mission &amp; vision
+                {t('mission', 'Our mission & vision')}
               </Button>
             </div>
           </Reveal>
