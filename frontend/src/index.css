@@ -109,3 +109,20 @@ html[data-theme='dark'] .text-navy { color: #e5edf8 !important; }
 html[data-theme='dark'] .text-ink { color: #d6e0ec !important; }
 html[data-theme='dark'] .border-navy\/10, html[data-theme='dark'] .border-navy\/8, html[data-theme='dark'] .border-navy\/15 { border-color: rgba(220,235,255,.16) !important; }
 html[data-theme='dark'] .field { background-color: #1e2d42; color: #e7edf5; border-color: rgba(220,235,255,.2); }
+
+
+/* Accessible contrast corrections for the selectable dark theme. */
+html[data-theme='dark'] body { color: #e7edf5 !important; }
+html[data-theme='dark'] [class*="text-ink/"],
+html[data-theme='dark'] [class*="text-navy/"] { color: #cbd8e8 !important; }
+html[data-theme='dark'] [class*="text-white/"] { color: #dce6f2 !important; }
+html[data-theme='dark'] .bg-growth-soft,
+html[data-theme='dark'] [class*="bg-growth-soft"] { background-color: #203d3b !important; color: #e1f4ed !important; }
+html[data-theme='dark'] .bg-deep { background-color: #0b1422 !important; }
+html[data-theme='dark'] .bg-royal { color: #ffffff !important; }
+html[data-theme='dark'] .bg-gold { color: #172437 !important; }
+html[data-theme='dark'] .prose-school p { color: #d4dfec !important; }
+html[data-theme='dark'] .field-label { color: #d7e3f0 !important; }
+html[data-theme='dark'] select,
+html[data-theme='dark'] option { background-color: #1e2d42 !important; color: #f1f5f9 !important; }
+html[data-theme='dark'] a:hover { color: #ffd27a; }
