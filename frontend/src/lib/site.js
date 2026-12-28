@@ -20,28 +20,10 @@ export const SCHOOL = {
 
 export const NAV_LINKS = [
   { label: 'Home', href: '/' },
-  {
-    label: 'About',
-    href: '/about/',
-    children: [
-      { label: 'Our School', href: '/about/' },
-      { label: 'Mission & Vision', href: '/mission-vision/' },
-      { label: 'School Life', href: '/school-life/' },
-    ],
-  },
-  {
-    label: 'Academics',
-    href: '/academics/',
-    children: [
-      { label: 'Academics Overview', href: '/academics/' },
-      { label: 'Pre-Primary (PPR)', href: '/pre-primary/' },
-      { label: 'Primary (PR)', href: '/primary/' },
-    ],
-  },
-  { label: 'Teachers', href: '/teachers/' },
+  { label: 'About', href: '/about/' },
+  { label: 'Academics', href: '/academics/' },
   { label: 'Admissions', href: '/admissions/' },
-  { label: 'News & Events', href: '/news/' },
-  { label: 'Gallery', href: '/gallery/' },
+  { label: 'News', href: '/news/' },
   { label: 'Contact', href: '/contact/' },
 ];
 
