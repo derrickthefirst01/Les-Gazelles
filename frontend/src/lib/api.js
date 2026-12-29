@@ -154,4 +154,8 @@ export const authApi = {
   me(token) {
     return request('/api/auth/me', { token });
   },
+  visitorRegister(name, email, password) { return request('/api/visitors/register', { method: 'POST', body: { name, email, password } }); },
+  visitorLogin(email, password) { return request('/api/visitors/login', { method: 'POST', body: { email, password } }); },
+  visitorMe(token) { return request('/api/visitors/me', { token }); },
+  updateVisitor(name, token) { return request('/api/visitors/me', { method: 'PATCH', body: { name }, token }); },
 };
