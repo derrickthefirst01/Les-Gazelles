@@ -1,0 +1,12 @@
+const express = require('express');
+const rateLimit = require('express-rate-limit');
+const asyncHandler = require('../utils/asyncHandler');
+const visitorAuth = require('../middleware/visitorAuth');
+const controller = require('../controllers/visitorAuthController');
+const router = express.Router();
+const limiter = rateLimit({ windowMs: 15 * 60 * 1000, limit: 10, standardHeaders: 'draft-7', legacyHeaders: false });
+router.post('/register', limiter, asyncHandler(controller.register));
+router.post('/login', limiter, asyncHandler(controller.login));
+router.get('/me', visitorAuth, asyncHandler(controller.me));
+router.patch('/me', visitorAuth, asyncHandler(controller.updateProfile));
+module.exports = router;
