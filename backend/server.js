@@ -14,6 +14,7 @@ const { setIO } = require('./utils/realtime');
 const { notFound, errorHandler } = require('./middleware/errorHandler');
 const photoRoutes = require('./routes/photoRoutes');
 const authRoutes = require('./routes/authRoutes');
+const visitorRoutes = require('./routes/visitorRoutes');
 const enquiryRoutes = require('./routes/enquiryRoutes');
 const applicationRoutes = require('./routes/applicationRoutes');
 const developerRoutes = require('./routes/developerRoutes');
@@ -56,6 +57,7 @@ async function start() {
   });
 
   app.use('/api/auth', authRoutes);
+  app.use('/api/visitors', visitorRoutes);
   app.use('/api/photos', photoRoutes);
   app.use('/api/enquiries', enquiryRoutes);
   app.use('/api/applications', applicationRoutes);
