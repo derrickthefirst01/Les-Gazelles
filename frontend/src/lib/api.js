@@ -156,6 +156,7 @@ export const authApi = {
   },
   visitorRegister(name, email, password) { return request('/api/visitors/register', { method: 'POST', body: { name, email, password } }); },
   visitorLogin(email, password) { return request('/api/visitors/login', { method: 'POST', body: { email, password } }); },
+  visitorGoogleLogin(credential) { return request('/api/visitors/google', { method: 'POST', body: { credential } }); },
   visitorMe(token) { return request('/api/visitors/me', { token }); },
   updateVisitor(name, token) { return request('/api/visitors/me', { method: 'PATCH', body: { name }, token }); },
 };
