@@ -1,0 +1,1 @@
+import { mount } from './mount'; import VisitorAccountPage from '../pages/VisitorAccountPage'; mount(<VisitorAccountPage />);
