@@ -18,6 +18,7 @@ module.exports = {
   adminEmail: (process.env.ADMIN_EMAIL || 'admin@lesgazelles.rw').toLowerCase(),
   adminPassword: process.env.ADMIN_PASSWORD,
   jwtSecret: process.env.JWT_SECRET,
+  googleClientId: process.env.GOOGLE_CLIENT_ID || '',
   clientOrigin: process.env.CLIENT_ORIGIN || 'http://localhost:5180',
   maxUploadMb: Number(process.env.MAX_UPLOAD_MB) || 15,
   uploadsDir: path.join(__dirname, '..', 'uploads'),
