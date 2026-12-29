@@ -6,6 +6,7 @@ import Button from '../ui/Button';
 import LanguageThemeControls, { translatedLabel } from './LanguageThemeControls';
 import { useLanguage } from '../../hooks/useLanguage';
 import { NAV_LINKS, SCHOOL } from '../../lib/site';
+import { getVisitorToken } from '../../lib/visitorAuth';
 
 function normalisePath(pathname) {
   return pathname.replace(/\/+$/, '') || '/';
@@ -16,6 +17,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const pathname = normalisePath(window.location.pathname);
+  const visitorSignedIn = Boolean(getVisitorToken());
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -96,7 +98,8 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-3 xl:flex">
-          <a href="/admin/" className="rounded-full border border-royal/30 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-royal transition hover:bg-royal hover:text-white">Sign in</a>
+          <a href={visitorSignedIn ? "/account/" : "/sign-in/"} className="rounded-full border border-royal/30 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-royal transition hover:bg-royal hover:text-white">{visitorSignedIn ? "My Account" : "Sign in"}</a>
+          {!visitorSignedIn && <a href="/sign-up/" className="rounded-full bg-royal px-4 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-white transition hover:bg-navy">Sign Up</a> }
           <LanguageThemeControls />
           <a
             href={SCHOOL.phoneHref}
@@ -166,7 +169,9 @@ export default function Navbar() {
                 ))}
               </nav>
               <div className="mt-6 flex flex-col gap-3">
-                <a href="/admin/" onClick={() => setOpen(false)} className="rounded-full border border-royal/30 px-4 py-3 text-center text-xs font-bold uppercase tracking-widest text-royal">School sign in</a>
+                <a href={visitorSignedIn ? "/account/" : "/sign-in/"} onClick={() => setOpen(false)} className="rounded-full border border-royal/30 px-4 py-3 text-center text-xs font-bold uppercase tracking-widest text-royal">{visitorSignedIn ? "My Account" : "Visitor sign in"}</a>
+                {!visitorSignedIn && <a href="/sign-up/" onClick={() => setOpen(false)} className="rounded-full bg-royal px-4 py-3 text-center text-xs font-bold uppercase tracking-widest text-white">Create visitor account</a>}
+                <a href="/admin/" onClick={() => setOpen(false)} className="text-center text-xs font-semibold text-ink/50">Staff portal</a>
                 <LanguageThemeControls compact />
                 <Button to="/apply/" className="w-full">
                   Apply Now
