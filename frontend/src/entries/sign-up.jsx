@@ -1,0 +1,1 @@
+import { mount } from './mount'; import VisitorAuthPage from '../pages/VisitorAuthPage'; mount(<VisitorAuthPage mode="register" />);
