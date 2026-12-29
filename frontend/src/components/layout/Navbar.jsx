@@ -169,7 +169,7 @@ export default function Navbar() {
                 ))}
               </nav>
               <div className="mt-6 flex flex-col gap-3">
-                <a href={visitorSignedIn ? "/account/" : "/sign-in/"} onClick={() => setOpen(false)} className="rounded-full border border-royal/30 px-4 py-3 text-center text-xs font-bold uppercase tracking-widest text-royal">{visitorSignedIn ? "My Account" : "Visitor sign in"}</a>
+                <a href={visitorSignedIn ? "/account/" : "/sign-in/"} onClick={() => setOpen(false)} className="rounded-full border border-royal/30 px-4 py-3 text-center text-xs font-bold uppercase tracking-widest text-royal">{visitorSignedIn ? "My Account" : "Sign In"}</a>
                 {!visitorSignedIn && <a href="/sign-up/" onClick={() => setOpen(false)} className="rounded-full bg-royal px-4 py-3 text-center text-xs font-bold uppercase tracking-widest text-white">Create visitor account</a>}
                 <a href="/admin/" onClick={() => setOpen(false)} className="text-center text-xs font-semibold text-ink/50">Staff portal</a>
                 <LanguageThemeControls compact />
