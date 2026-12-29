@@ -7,6 +7,7 @@ const router = express.Router();
 const limiter = rateLimit({ windowMs: 15 * 60 * 1000, limit: 10, standardHeaders: 'draft-7', legacyHeaders: false });
 router.post('/register', limiter, asyncHandler(controller.register));
 router.post('/login', limiter, asyncHandler(controller.login));
+router.post('/google', limiter, asyncHandler(controller.googleLogin));
 router.get('/me', visitorAuth, asyncHandler(controller.me));
 router.patch('/me', visitorAuth, asyncHandler(controller.updateProfile));
 module.exports = router;
