@@ -1,69 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace https://www.lesgazelles.rw with the live domain after deployment. -->
+<!-- Sitemap for the live Les Gazelles website. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.lesgazelles.rw/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.lesgazelles.rw/about/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/about/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lesgazelles.rw/mission-vision/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/mission-vision/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.lesgazelles.rw/academics/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/academics/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.lesgazelles.rw/pre-primary/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/pre-primary/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lesgazelles.rw/primary/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/primary/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lesgazelles.rw/admissions/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/admissions/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.lesgazelles.rw/school-life/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/school-life/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.lesgazelles.rw/news/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/news/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.lesgazelles.rw/gallery/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/gallery/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lesgazelles.rw/contact/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <loc>https://les-gazelles-nursery-and-primary-school.onrender.com/contact/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
